@@ -1,0 +1,125 @@
+body{
+    padding-top: 10vh;
+    background-color: #93B1A6;
+    color: white;
+}
+
+.hero{
+    background-color:#12544F;
+    height: 65vh;
+    width: 100%;
+    margin-bottom: 15vh;
+    color: white;
+}
+.explor{
+    background-color:#092328;
+    color: #8BBB92;
+}
+.explor:hover{
+      background-color:#93B1A6;
+    color: white;
+    border: 1px solid white;
+
+}
+
+.slidein {
+  transform: translateX(-100%);
+  animation: slideIn 1.5s forwards;
+}
+.slideout {
+  transform: translateX(100%);
+  animation: slideIn 1.5s forwards;
+}
+@keyframes slideIn {
+  to {
+    transform: translateX(0);
+  }
+}
+
+.pulse {
+  animation: pulse 3s infinite;
+}
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.3);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+
+
+.courses{
+    padding-top: 10vh;
+}
+
+.search,.student,.email{
+    margin-bottom: 5vh;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    padding: 5px;
+    background-color:#12544F;
+    color: white;
+    
+}
+.search::placeholder,.student::placeholder,.email::placeholder{
+    color: white;
+}
+
+.searchbtn{
+    background-color:#092328;
+    border: 1px solid white;
+    color: #8BBB92;
+}
+.searchbtn:hover{
+    background-color:#5C8374;
+    color: #092328;
+
+
+}
+
+.level{
+    margin-bottom: 5vh;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    padding: 5px;
+    background-color: #12544F;
+    color: white;
+}
+.card{
+    background-color:#12544F ;
+    color: white;
+    border: 2px solid white;
+}
+.card .button{
+    border: 1px solid white;
+}
+
+.scale:hover {
+  animation: scaleUp 0.4s forwards;
+
+}
+@keyframes scaleUp {
+  to {
+    transform: scale(1.07);
+  }
+}
+.registerbtn{
+   background-color:#12544F;
+   border: 2px solid white;
+
+}
+.registerbtn:hover{
+   background-color:#5C8374;
+  }
+
+
+  .register{
+      background-color:#12544F;
+      border: 2px solid white;
+
+  }
